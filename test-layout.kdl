@@ -1,0 +1,8 @@
+layout {
+    tab {
+        pane split_direction="vertical" {
+            pane
+            plugin location="file:./target/wasm32-wasip1/debug/zellij-colorful.wasm"
+        }
+    }
+}
