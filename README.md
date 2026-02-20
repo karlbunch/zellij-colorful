@@ -4,6 +4,8 @@ A small Zellij plugin that assigns a random dark background color to each new te
 
 It is intended to exercise the `set_pane_color` plugin API.
 
+![zellij-colorful in action](zellij-colorful.png)
+
 ## Setup (until PR #4737 is merged)
 
 This plugin requires the `set_pane_color` API from
@@ -35,16 +37,16 @@ relative path to `zellij-tile`):
 ```bash
 git clone https://github.com/karlbunch/zellij-colorful.git
 cd zellij-colorful
-cargo build --target wasm32-wasip1
+cargo build --release --target wasm32-wasip1
 ```
 
-Output: `target/wasm32-wasip1/debug/zellij-colorful.wasm`
+Output: `target/wasm32-wasip1/release/zellij-colorful.wasm`
 
 ## Install
 
 ```bash
 mkdir -p ~/.config/zellij
-cp target/wasm32-wasip1/debug/zellij-colorful.wasm ~/.config/zellij/zellij-colorful.wasm
+cp target/wasm32-wasip1/release/zellij-colorful.wasm ~/.config/zellij/zellij-colorful.wasm
 ```
 
 ## Configure Zellij
@@ -72,7 +74,7 @@ Restart Zellij after editing config.
 This repo includes `test-layout.kdl`:
 
 ```bash
-zellij --layout ./test-layout.kdl
+zellij --config-dir $PWD --layout ./test-layout.kdl
 ```
 
 ## Behavior

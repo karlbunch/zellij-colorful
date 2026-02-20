@@ -1,8 +1,17 @@
+plugins {
+    colorful location="file:./target/wasm32-wasip1/release/zellij-colorful.wasm"
+}
+
+load_plugins {
+    "colorful"
+}
+
 layout {
-    tab {
-        pane split_direction="vertical" {
-            pane
-            plugin location="file:./target/wasm32-wasip1/debug/zellij-colorful.wasm"
-        }
+    pane size=1 borderless=true {
+        plugin location="tab-bar"
+    }
+    pane
+    pane size=1 borderless=true {
+        plugin location="status-bar"
     }
 }
