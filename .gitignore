@@ -1,4 +1,5 @@
 /target
+config.kdl
 
 # OS/editor noise
 .DS_Store
